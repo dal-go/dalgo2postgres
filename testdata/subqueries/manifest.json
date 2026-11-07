@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceModule": "github.com/dal-go/dalgo",
-  "sourceVersion": "v0.100.0",
+  "sourceVersion": "v0.102.0",
   "sourceCommit": "82c6327e7249dfade304cfd6f7b0da954aa726b0",
   "sourcePath": "tugql/testdata/subqueries",
   "files": {

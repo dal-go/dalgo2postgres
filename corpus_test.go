@@ -3,7 +3,7 @@ package dalgo2postgres
 import (
 	"bytes"
 	"crypto/sha256"
-	"encoding/json"
+	json "encoding/json/v2"
 	"errors"
 	"fmt"
 	"math"
@@ -276,7 +276,7 @@ func rowDifference(got, want []map[string]any) string {
 }
 
 func compact(value any) string {
-	encoded, err := json.Marshal(value)
+	encoded, err := json.Marshal(value, json.Deterministic(true))
 	if err != nil {
 		return fmt.Sprintf("%v", value)
 	}

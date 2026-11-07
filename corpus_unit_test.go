@@ -1,7 +1,7 @@
 package dalgo2postgres
 
 import (
-	"encoding/json"
+	json "encoding/json/v2"
 	"errors"
 	"fmt"
 	"math"
