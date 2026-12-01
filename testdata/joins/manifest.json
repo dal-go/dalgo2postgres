@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceModule": "github.com/dal-go/dalgo",
-  "sourceVersion": "v0.102.6",
-  "sourceCommit": "5617717eddee781504043a4898c5c9f9f21210bb",
+  "sourceVersion": "v0.104.3-0.20261201100404-9774060631db",
+  "sourceCommit": "9774060631dbd7ce7058f4126f7fb765aba0a491",
   "sourcePath": "tugql/testdata/joins",
   "files": {
     "chinook-hinted.tugql.yaml": "691b7456da751808f634b7b0fc8e4b1eb9e26b7b648af59376af2fcd00b189c4",

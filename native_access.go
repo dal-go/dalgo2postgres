@@ -2,7 +2,8 @@ package dalgo2postgres
 
 import (
 	"context"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	json "encoding/json/v2"
 	"fmt"
 	"time"
 
@@ -230,7 +231,7 @@ func readNativeCatalog(ctx context.Context, db catalogQueryer, schema, name stri
 		return nil, fmt.Errorf("dalgo2postgres: native access of %s: %w", label, err)
 	}
 	var cat pgCatalog
-	if err := json.Unmarshal([]byte(doc), &cat); err != nil {
+	if err := json.Unmarshal([]byte(doc), &cat, jsonv1.DefaultOptionsV1()); err != nil {
 		return nil, fmt.Errorf("dalgo2postgres: native access of %s decode: %w", label, err)
 	}
 	if cat.Version < minNativeAccessVersion {
