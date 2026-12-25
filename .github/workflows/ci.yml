@@ -34,7 +34,7 @@ jobs:
     needs: [integration]
     permissions:
       contents: write
-    uses: strongo/cicd/.github/workflows/workflow.yml@a711337e56fcd1a58411906a1c639822b4bac510 # v1.27.11
+    uses: strongo/cicd/.github/workflows/workflow.yml@d1dbaa8b3582aaba756a3e54d254cfdd93adeace # v1.28.0
     secrets:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     with:
